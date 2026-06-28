@@ -1,0 +1,30 @@
+services:
+
+  backend:
+    build:
+      context: ./SezzleCalculator/SezzleCalculator
+      dockerfile: Dockerfile
+
+    container_name: sezzle-backend
+
+    ports:
+      - "8080:8080"
+
+
+
+  frontend:
+    build:
+      context: ./SezzleCalculatorFrontend/sezzle-calculator-frontend
+      dockerfile: Dockerfile
+
+    container_name: sezzle-frontend
+
+    ports:
+      - "3000:80"
+
+    depends_on:
+      - backend
+
+  
+
+

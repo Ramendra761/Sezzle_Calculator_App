@@ -1,0 +1,210 @@
+/* Main calculator container */
+.calculator {
+
+    width: 380px;
+
+    background: #ffffff;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+
+}
+
+/* Heading */
+
+.calculator h2 {
+
+    text-align: center;
+
+    margin-bottom: 25px;
+
+    color: #333;
+
+}
+
+/* Labels */
+
+.calculator label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    color: #444;
+
+}
+
+/* Input Fields */
+
+.calculator input {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 18px;
+
+    font-size: 16px;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 6px;
+
+    box-sizing: border-box;
+
+}
+
+/* Input Focus */
+
+.calculator input:focus {
+
+    outline: none;
+
+    border-color: #1976d2;
+
+}
+
+/* Operation Buttons */
+
+.button-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+}
+
+/* Individual Button */
+
+.button-container button {
+
+    padding: 14px;
+
+    font-size: 18px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    background: #eeeeee;
+
+    transition: 0.3s;
+
+}
+
+/* Hover Effect */
+
+.button-container button:hover {
+
+    background: #dcdcdc;
+
+}
+
+/* Selected Operation */
+
+.selected {
+
+    background: #1976d2 !important;
+
+    color: white;
+
+}
+
+/* Equal Button */
+
+.calculate-button {
+
+    width: 100%;
+
+    padding: 15px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    background: #28a745;
+
+    color: white;
+
+    transition: 0.3s;
+
+}
+
+/* Equal Button Hover */
+
+.calculate-button:hover {
+
+    background: #218838;
+
+}
+
+/* Disabled Equal Button */
+
+.calculate-button:disabled {
+
+    background: gray;
+
+    cursor: not-allowed;
+
+}
+
+/* Result */
+
+.result {
+
+    margin-top: 25px;
+
+    text-align: center;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: #1b5e20;
+
+}
+
+/* Error Message */
+
+.error {
+
+    margin-top: 20px;
+
+    text-align: center;
+
+    color: red;
+
+    font-weight: bold;
+
+}
+
+/* Mobile View */
+
+@media (max-width: 450px) {
+
+    .calculator {
+
+        width: 95%;
+
+        padding: 18px;
+
+    }
+
+}
